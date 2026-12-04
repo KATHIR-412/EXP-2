@@ -109,6 +109,5 @@ ht
 
 <img width="1279" height="741" alt="image" src="https://github.com/user-attachments/assets/14f9d4a1-9a31-42cb-8ead-10116dc71cd1" />
 
-## RESULT
-
-Thus, the open circuit and load tests were conducted on the D.C. shunt generator, and its open circuit and load characteristics were obtained.
+## RESULT:
+Thus, the open circuit and load tests were conducted on the D.C. shunt generator, and its open circuit and load characteristics were obtained .
